@@ -1,7 +1,10 @@
 -- Project: Fundraising Data Analytics
--- Description: Create project database
+-- Description: Create project database if it does not exist
 
-CREATE DATABASE FundraisingDB;
+IF DB_ID('FundraisingDB') IS NULL
+BEGIN
+    CREATE DATABASE FundraisingDB;
+END;
 GO
 
 USE FundraisingDB;
